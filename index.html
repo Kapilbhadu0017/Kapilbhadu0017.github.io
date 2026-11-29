@@ -6,6 +6,11 @@
 <h1>Kapil Bhadu</h1><p class="tag">Automation &amp; data engineer</p>
 <p>I move businesses off expensive per-task tools like Zapier and Make onto their own n8n server, keep it running, and build custom MCP servers so AI tools can work with your data. Fixed scope, fixed price, in USD or INR.</p>
 
+<h2 id="demo">See it work (99 seconds)</h2>
+<a class="video" href="https://youtu.be/_LZoRcJrmb0" data-yt="_LZoRcJrmb0" aria-label="Play the Zapier to n8n demo video"><img src="/demo.jpg" width="1280" height="720" alt="Zapier to n8n demo video"><span class="play" aria-hidden="true"></span></a>
+<p>The same lead-form automation, first in Zapier, then in n8n: someone fills in the form, they get an automatic email, and the owner gets a Telegram alert. This is a demo I built, not client work.</p>
+<p class="note">About the numbers: "around $1,000 a year" assumes about 1,000 leads a month with 5 billable steps each (roughly $89–133 a month on Zapier in November 2026, compared with about $10 for a server), before my fee. The small demo in the video uses 2 billable steps. Your saving depends on your plan and usage. The video loads from YouTube only when you press play. Not playing? <a href="https://youtu.be/_LZoRcJrmb0">Watch on YouTube</a>.</p>
+
 <h2>Services &amp; pricing</h2>
 <div class="grid">
 <div class="card"><h3>1. Zapier / Make → n8n migration</h3>
@@ -29,8 +34,19 @@
 <ol><li>You send me a short description of what you want automated (see <a href="/contact.html">Contact</a>).</li>
 <li>I reply with a fixed scope and price. No work starts before you approve it.</li>
 <li>You pay a 50% advance, I deliver, and the balance is due on delivery. International clients pay by PayPal invoice in USD, clients in India pay in INR through Cashfree. <a href="/contact.html">Email me</a> to get an invoice.</li></ol>
-<p>Live demos and case studies are coming soon.</p>
 <p><a href="https://github.com/Kapilbhadu0017">GitHub</a> · <a href="https://linkedin.com/in/kapil-bhadu">LinkedIn</a></p>
 
 <footer><a href="/terms.html">Terms &amp; Conditions</a><a href="/refund.html">Refunds &amp; Cancellations</a><a href="/privacy.html">Privacy</a><a href="/contact.html">Contact</a><br>&copy; 2026 Kapil Bhadu (sole proprietor). Udyam (MSME) Registration No. UDYAM-RJ-25-0125458, Government of India. Payments are processed by Cashfree Payments (INR) or PayPal (USD).</footer>
-</main></body></html>
+</main><script>
+document.querySelector('.video').addEventListener('click',function(e){
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  e.preventDefault();
+  var f=document.createElement('iframe');
+  f.className='video';f.title='Zapier to n8n demo video';
+  f.src='https://www.youtube-nocookie.com/embed/'+this.dataset.yt+'?autoplay=1&rel=0';
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+  this.replaceWith(f);f.focus();
+});
+</script>
+</body></html>
